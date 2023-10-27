@@ -19,3 +19,8 @@ I've been having weird screen glitches on my monitor, never had it before, but i
 
 ## Things I want to know more about
 I'd like to review and study the more common command line tools so I can integrate them into my brain without being lost when it comes to use them more specifically is there an easy way to remember stuff like this or does it confuse even the older IT folks?
+
+
+Resources:
+
+https://www.professormesser.com/professor-messer-archives/220-1002/microsoft-command-line-tools/
