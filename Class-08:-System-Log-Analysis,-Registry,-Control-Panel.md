@@ -1,4 +1,4 @@
-The Windows Registry I believe will be important once we start messing with power shell and working out its mechanics. 
+## The Windows Registry I believe will be important once we start messing with power shell and working out its mechanics. 
 
 ## What is the Windows Registry, and what does it store?
 
